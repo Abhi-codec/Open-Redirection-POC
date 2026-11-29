@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html>
+<body>
+  <h2>Redirect PoC</h2>
+  <a href="https://evil.com/">Click here</a>
+</body>
+</html>
